@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Quiz App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="quiz-container">
+
+        <header class="quiz-header">
+            <h1>JavaScript Quiz</h1>
+            <p>Test your programming knowledge!</p>
+        </header>
+
+        <!-- Quiz Information -->
+        <section id="quiz-section">
+
+            <div class="quiz-info">
+                <p>Question: <span id="question-number">1</span>/10</p>
+                <p>Score: <span id="score">0</span></p>
+                <p>Time: <span id="timer">15</span>s</p>
+            </div>
+
+            <!-- Timer Progress Bar -->
+            <div class="timer-bar">
+                <div id="timer-progress"></div>
+            </div>
+
+            <!-- Question -->
+            <h2 id="question">Question will appear here</h2>
+
+            <!-- Answer Options -->
+            <div id="options-container"></div>
+
+            <!-- Feedback -->
+            <p id="feedback"></p>
+
+            <button id="next-btn" disabled>Next Question</button>
+
+        </section>
+
+        <!-- Result Section -->
+        <section id="result-section" class="hidden">
+
+            <h2>Quiz Completed!</h2>
+
+            <p>Your final score:</p>
+
+            <h1 id="final-score">0/10</h1>
+
+            <p id="result-message"></p>
+
+            <button id="restart-btn">Restart Quiz</button>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
